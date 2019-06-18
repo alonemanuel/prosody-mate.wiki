@@ -15,7 +15,13 @@
 ***
 ## Back-end Flow
 ### User POV
-1. 
+1. The training data is gathered locally using `DataGetter`.
+2. Raw data (=file names) is fed into `ModelSelector`.
+3. `ModelSelector.select_model(raw_data)` is invoked. 
+4. `self.explore_models()' is invoked.
+5. `explore_models()` then selects the best model and returns it (unfitted).
+6. `Learner.fit(all_data)' is invoked which learns *all the data*.
+7. The learner is supplied to the Manager module which runs the show.
 
 ### Program POV
-1. bla
+1. 
